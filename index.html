@@ -1,38 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width,
-initial-scale=1.0">
- <title>Pulsar X2H Gaming Mouse | Produk Showcase</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulsar X2H — High-Hump Symmetrical Esports Mouse</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <pre>
-        Nama    : M SUltan Hafidz H
-        NIM     : A12.2024.07163
-        Alamat  : Semarang
-    </pre>
- <h2>Deskripsi Pulsar X2H</h2>
- <p>
-Pulsar X2H adalah salah satu mouse gaming ringan yang dirancang untuk 
-pemain yang mengutamakan kecepatan, presisi, dan kenyamanan. Mouse 
-ini merupakan versi high profile dari Pulsar X2, sehingga bagian 
-punggung mouse lebih tinggi dan memberikan support lebih baik untuk 
-telapak tangan, khususnya bagi pengguna dengan gaya genggaman palm grip 
-atau claw grip. Dengan bobot yang sangat ringan, sekitar 54 gram, X2H 
-menawarkan kontrol yang responsif tanpa membuat tangan cepat lelah, 
-cocok digunakan dalam sesi gaming kompetitif yang panjang.
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">X2H</span>
+        <span class="brand-text">PULSAR <span>PRECISION</span></span>
+      </a>
 
-Dari sisi performa, Pulsar X2H dibekali sensor PixArt PAW3395, salah 
-satu sensor terbaik saat ini dengan DPI hingga 26.000 dan polling rate 
-tinggi untuk memastikan tracking yang akurat. Ditambah lagi dengan 
-switch berkualitas dan desain simetris tanpa honeycomb holes, mouse ini 
-tidak hanya kuat tetapi juga terlihat bersih dan modern. Kombinasi 
-desain ergonomis, bobot ringan, serta performa tinggi membuat Pulsar X2H 
-menjadi pilihan menarik bagi gamer yang mencari keseimbangan antara 
-kenyamanan dan kecepatan.
- <a href="https://www.pulsar.gg">Website</a>
- </p>
- <img src="pulsarX2H.webp" alt="image">
+      <nav class="nav-links" aria-label="Page navigation">
+        <a href="#fit-calculator">Grip Fit</a>
+        <a href="#comparator">Comparator</a>
+        <a href="#specs">Specs</a>
+      </nav>
+
+      <button type="button" id="btn-open-drawer" class="btn btn-solid">
+        Configure &amp; Pre-Order <span id="order-badge" class="badge-count mono-num">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Showcase -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">High-Profile Symmetrical Engineering</p>
+          <h1 class="hero-title">Pulsar X2H<br /><span>Built for Locked-In Control.</span></h1>
+          <p class="hero-lead">
+            Engineered with an elevated rear hump and narrow waist geometry to anchor aggressive claw and palm-claw grips at an ultra-light 54 grams without honeycomb cutouts.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric-cell">
+              <span class="metric-label">Weight</span>
+              <strong class="metric-val mono-num">54 g</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Sensor</span>
+              <strong class="metric-val mono-num">PAW3395</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Max DPI</span>
+              <strong class="metric-val mono-num">26,000</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Polling</span>
+              <strong class="metric-val mono-num">4000 Hz</strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" id="btn-hero-configure" class="btn btn-solid">Configure Edition</button>
+            <a href="#fit-calculator" class="btn btn-outline">Check Hand Fit</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="product-frame">
+            <img src="pulsarX2H.webp" alt="Pulsar X2H high-hump wireless esports gaming mouse" />
+            <div class="frame-caption">
+              <span>MODEL: PX2H-24</span>
+              <span class="mono-num">120.4 × 65 × 39 mm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grip-Style & Hand-Size Fit Calculator -->
+    <section id="fit-calculator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Ergonomic Sizing</p>
+            <h2 class="section-title">Grip-Style &amp; Hand-Size Fit Calculator</h2>
+          </div>
+          <span class="mono-tag">Size 1 Mini vs Size 2 Medium</span>
+        </div>
+
+        <div class="fit-grid">
+          <div class="card fit-controls">
+            <div class="field-group">
+              <span class="field-label">Primary Grip Style</span>
+              <div class="grip-pills" id="grip-pills" role="radiogroup" aria-label="Grip Style">
+                <button type="button" class="grip-btn active" data-grip="Claw">Claw Grip</button>
+                <button type="button" class="grip-btn" data-grip="Fingertip">Fingertip</button>
+                <button type="button" class="grip-btn" data-grip="Palm">Palm Grip</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="hand-length" class="field-label">Hand Length (Wrist crease to middle fingertip): <strong id="hand-length-val" class="mono-num">18.5 cm</strong></label>
+              <input id="hand-length" type="range" min="15.0" max="22.0" step="0.5" value="18.5" class="range" />
+            </div>
+
+            <div class="field-group">
+              <label for="hand-width" class="field-label">Hand Width (Across knuckles incl. thumb): <strong id="hand-width-val" class="mono-num">9.5 cm</strong></label>
+              <input id="hand-width" type="range" min="7.5" max="12.0" step="0.5" value="9.5" class="range" />
+            </div>
+          </div>
+
+          <div class="card fit-output" id="fit-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Benchmark Comparator -->
+    <section id="comparator" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Telemetry Comparison</p>
+            <h2 class="section-title">Benchmark Mouse Spec Comparator</h2>
+          </div>
+          <div class="bench-toggles" id="bench-toggles" aria-label="Select benchmark mice"></div>
+        </div>
+
+        <div class="table-wrap card">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Specification</th>
+                <th>Pulsar X2H</th>
+                <th id="comp-head-1">G Pro X Superlight 2</th>
+                <th id="comp-head-2">Razer Viper V3 Pro</th>
+                <th id="comp-head-3">Zowie U2</th>
+              </tr>
+            </thead>
+            <tbody id="comparator-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section id="specs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Hardware Sheet</p>
+            <h2 class="section-title">Full Technical Specifications</h2>
+          </div>
+          <span class="mono-tag">Solid Shell · Zero Cutouts</span>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-row"><span>Sensor Architecture</span><strong class="mono-num">PixArt PAW3395 Optical</strong></div>
+          <div class="spec-row"><span>Resolution Range</span><strong class="mono-num">50 – 26,000 DPI</strong></div>
+          <div class="spec-row"><span>Tracking Speed / Accel</span><strong class="mono-num">650 IPS · 50G</strong></div>
+          <div class="spec-row"><span>Primary Switches</span><strong class="mono-num">Optical Micro-Switch (90M)</strong></div>
+          <div class="spec-row"><span>Encoder</span><strong class="mono-num">Pulsar Blue Tactile</strong></div>
+          <div class="spec-row"><span>Polling Rate</span><strong class="mono-num">1000 Hz (4000 Hz w/ 4K Dongle)</strong></div>
+          <div class="spec-row"><span>Mass (Size 2 / Size 1)</span><strong class="mono-num">54 g / 52 g (±1 g)</strong></div>
+          <div class="spec-row"><span>Connectivity</span><strong class="mono-num">2.4GHz Wireless / USB-C Paracord</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Pulsar X2H Hardware Showcase</span>
+      <span class="mono-num">Monochrome Precision Edition</span>
+    </div>
+  </footer>
+
+  <!-- Pre-Order / Configurator Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="config-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">Direct Build Reservation</p>
+        <h2 id="drawer-title" class="drawer-title">Configure Pulsar X2H</h2>
+      </div>
+      <button type="button" id="btn-close-drawer" class="btn btn-outline btn-sm" aria-label="Close configurator">Close</button>
+    </div>
+
+    <form id="preorder-form" class="drawer-body">
+      <div class="field-group">
+        <label for="cfg-edition" class="field-label">Edition</label>
+        <select id="cfg-edition" class="select">
+          <option value="Standard Wireless ($99)">Standard Wireless — $99</option>
+          <option value="4K Dongle Bundle ($119)">4K Dongle Bundle — $119</option>
+          <option value="eS Tournament OLED ($129)">eS Tournament OLED — $129</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="cfg-size" class="field-label">Shell Size</label>
+        <select id="cfg-size" class="select">
+          <option value="Size 2 Medium (54g)">Size 2 Medium (120.4 × 65 × 39 mm · 54g)</option>
+          <option value="Size 1 Mini (52g)">Size 1 Mini (115.6 × 62 × 38 mm · 52g)</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="cfg-color" class="field-label">Finish</label>
+        <select id="cfg-color" class="select">
+          <option value="Carbon Black">Carbon Black Matte</option>
+          <option value="Chalk White">Chalk White Matte</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="cfg-skates" class="field-label">Skate Pack</label>
+        <select id="cfg-skates" class="select">
+          <option value="PTFE Rounded Stock">PTFE Rounded Stock (+$0)</option>
+          <option value="Superglide Glass Skates">Superglide Glass Skates (+$18)</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="cfg-buyer" class="field-label">Reservation Name / Handle</label>
+        <input id="cfg-buyer" type="text" class="input" placeholder="e.g. Alex Pratama" required />
+      </div>
+
+      <div class="drawer-summary">
+        <span>Estimated Total</span>
+        <strong id="cfg-total" class="mono-num">$99</strong>
+      </div>
+
+      <div class="drawer-actions">
+        <button type="submit" id="btn-save-order" class="btn btn-solid">Save Pre-Order</button>
+        <button type="button" id="btn-clear-orders" class="btn btn-outline">Clear Saved</button>
+      </div>
+
+      <div class="saved-orders">
+        <p class="field-label">Saved Reservations (<span id="saved-count" class="mono-num">0</span>)</p>
+        <ul id="saved-orders-list" class="orders-list"></ul>
+      </div>
+    </form>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
