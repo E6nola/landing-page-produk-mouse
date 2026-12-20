@@ -1,19 +1,20 @@
-﻿# Pulsar X2H — Hardware Showcase
+﻿# Pulsar X2H: Hardware Launch Showcase
 
 ## Overview
-A monochrome hardware showcase page for the **Pulsar X2H** high-hump symmetrical esports gaming mouse. Built with clean Swiss-inspired typography, `tabular-nums` telemetry metrics, and interactive buyer decision tools.
+Editorial hardware product launch page for the **Pulsar X2H** high-hump symmetrical wireless esports gaming mouse. Built with a Golden Symmetry (`61.8% : 38.2%`) layout, `Bodoni Moda` and `Jost` typography, `tabular-nums` hardware telemetry, and full interactive buyer decision tools.
 
 ## Features
-- **Hero Hardware Showcase**: High-contrast monochrome frame featuring `pulsarX2H.webp` and core telemetry specs (`54 g`, `PAW3395`, `26,000 DPI`, `4000 Hz`).
-- **Grip-Style & Hand-Size Fit Calculator**: Select `Claw`, `Fingertip`, or `Palm` grip and adjust hand length/width sliders to compute size recommendations (`Size 1 Mini` vs `Size 2 Medium`) and fit scores.
-- **Interactive Benchmark Spec Comparator**: Toggle and compare the Pulsar X2H against flagship benchmark mice (`G Pro X Superlight 2`, `Razer Viper V3 Pro`, `Zowie U2`) across weight, sensor, polling rate, switches, and hump geometry.
-- **Technical Specification Sheet**: Complete hardware breakdown covering sensor architecture, switches, encoder, mass, and connectivity.
-- **Pre-Order Configurator Drawer (`localStorage`)**: Configure edition, shell size, colorway, and skate pack with live pricing and persistent reservation storage.
+- **Phi Editorial Hero & Noir Studio Stage**: Balanced `61.8%` Pure White editorial masthead paired with a `38.2%` Ink Black studio frame showcasing `pulsarX2H.webp`, `52g / 54g` weight spec strip, and core hardware specifications (`PAW3395`, `26,000 DPI`, `4000 Hz`, `90M` optical switches).
+- **Interactive PAW3395 Sensor & Polling Lab**: Full-bleed Sunburst Yellow engineering panel with circular DPI (`400`, `800`, `1600`, `3200`) and wireless polling (`1K`, `4K`) selectors computing real report intervals (`1.00 ms` vs `0.25 ms`), counts per centimeter, and proportional latency cadence with direct sync to the build configurator.
+- **Grip-Style & Hand-Size Fit Calculator**: Select `Claw`, `Fingertip`, or `Palm` grip and adjust hand length (`15.0` to `22.0 cm`) and width (`7.5` to `12.0 cm`) sliders to calculate recommended shell sizing (`Size 1 Mini` vs `Size 2 Medium`) and apply the result straight to your build.
+- **Flagship Spec Comparator**: Toggle benchmark comparisons against `G Pro X Superlight 2`, `Razer Viper V3 Pro`, and `Zowie U2` across mass proportion strips, optical sensors, wireless polling, switches, and rear hump geometry.
+- **Technical Specification Sheet**: Side-profile shell schematic and numbered hairline ledger detailing sensor architecture, switches, encoder, mass, and connectivity.
+- **Tri-Band Build Configurator & Saved Reservations (`localStorage`)**: Configure edition (`Standard Wireless`, `4K Dongle Bundle`, `eS Tournament OLED`), shell size, finish, and skate pack with live Ink Black summary pricing, inline form validation, local persistence, and a keyboard-accessible slide-over builds drawer.
 
 ## Tech Stack
-- Semantic HTML5
-- Monochrome CSS3 (Responsive Grid, Flexbox, `tabular-nums`)
-- Vanilla ES6+ JavaScript (`localStorage`)
+- Semantic HTML5 (WCAG 2.2 AA landmarks, ARIA controls, skip link)
+- CSS3 Custom Properties (Phi Grid, 8-point rhythm, responsive down to `360px`, `prefers-reduced-motion`)
+- Vanilla ES6+ JavaScript (`localStorage` with graceful in-memory fallback)
 
 ## Live Demo
 - [https://e6nola.github.io/landing-page-produk-mouse/](https://e6nola.github.io/landing-page-produk-mouse/)
