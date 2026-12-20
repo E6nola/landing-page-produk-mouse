@@ -3,136 +3,314 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pulsar X2H — High-Hump Symmetrical Esports Mouse</title>
+  <title>Pulsar X2H | High-Hump Symmetrical Esports Mouse</title>
+  <meta name="description" content="Pulsar X2H wireless esports gaming mouse with elevated rear hump, PixArt PAW3395 optical sensor, 52g to 54g solid shell, and interactive grip fit and build configurator." />
   <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand">
-        <span class="brand-mark">X2H</span>
-        <span class="brand-text">PULSAR <span>PRECISION</span></span>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" data-surface="light">
+    <div class="wrap header-bar">
+      <a href="#top" class="brand-link" aria-label="Pulsar X2H Home">
+        <span>PULSAR</span>
+        <span class="brand-solar-dot" aria-hidden="true"></span>
+        <span>X2H</span>
       </a>
 
-      <nav class="nav-links" aria-label="Page navigation">
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#sensor">Sensor</a>
         <a href="#fit-calculator">Grip Fit</a>
-        <a href="#comparator">Comparator</a>
+        <a href="#comparator">Compare</a>
         <a href="#specs">Specs</a>
+        <a href="#reserve">Reserve</a>
       </nav>
 
-      <button type="button" id="btn-open-drawer" class="btn btn-solid">
-        Configure &amp; Pre-Order <span id="order-badge" class="badge-count mono-num">0</span>
-      </button>
+      <div class="header-utils">
+        <button type="button" id="btn-open-drawer" class="bag-trigger" aria-label="Open saved build reservations">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+            <rect x="4" y="8" width="16" height="13" />
+            <path d="M8 8V6a4 4 0 0 1 8 0v2" />
+          </svg>
+          <span class="bag-label">Builds</span>
+          <span id="order-badge" class="bag-count tabular">0</span>
+        </button>
+
+        <button type="button" id="btn-menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-panel">
+          <svg id="icon-menu-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="8" x2="21" y2="8" />
+            <line x1="3" y1="16" x2="21" y2="16" />
+          </svg>
+          <svg id="icon-menu-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" hidden>
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
     </div>
+
+    <nav id="mobile-nav-panel" class="mobile-nav-panel" aria-label="Mobile navigation" hidden>
+      <div class="mobile-nav-list">
+        <a href="#sensor">Sensor Architecture</a>
+        <a href="#fit-calculator">Grip &amp; Hand Fit</a>
+        <a href="#comparator">Spec Comparator</a>
+        <a href="#specs">Technical Sheet</a>
+        <a href="#reserve">Configure &amp; Reserve</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <!-- Hero Showcase -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">High-Profile Symmetrical Engineering</p>
-          <h1 class="hero-title">Pulsar X2H<br /><span>Built for Locked-In Control.</span></h1>
-          <p class="hero-lead">
-            Engineered with an elevated rear hump and narrow waist geometry to anchor aggressive claw and palm-claw grips at an ultra-light 54 grams without honeycomb cutouts.
-          </p>
-
-          <div class="hero-metrics">
-            <div class="metric-cell">
-              <span class="metric-label">Weight</span>
-              <strong class="metric-val mono-num">54 g</strong>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-label">Sensor</span>
-              <strong class="metric-val mono-num">PAW3395</strong>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-label">Max DPI</span>
-              <strong class="metric-val mono-num">26,000</strong>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-label">Polling</span>
-              <strong class="metric-val mono-num">4000 Hz</strong>
-            </div>
+  <main id="main-content">
+    <!-- SECTION 1: Balanced Phi 61.8% Pure White Editorial Hero : 38.2% Noir Studio Stage -->
+    <section id="top" class="hero-section" data-surface="light">
+      <div class="phi-grid hero-shell">
+        <div class="hero-editorial">
+          <div class="hero-spine-col">
+            <span class="hero-vertical-strip sn-vertical-rl tabular">52G ULTRA-LIGHT</span>
+            <span class="hero-spine-code sn-vertical-rl tabular">PX2H-24</span>
           </div>
 
-          <div class="hero-actions">
-            <button type="button" id="btn-hero-configure" class="btn btn-solid">Configure Edition</button>
-            <a href="#fit-calculator" class="btn btn-outline">Check Hand Fit</a>
-          </div>
-        </div>
+          <div class="hero-content">
+            <div class="hero-title-group">
+              <h1 class="hero-display">
+                <span class="hero-display-row">PULSAR</span>
+                <span class="hero-display-row hero-display-accent">
+                  <span>X2H</span>
+                  <span class="solar-orb-mark" aria-hidden="true"></span>
+                </span>
+              </h1>
 
-        <div class="hero-media">
-          <div class="product-frame">
-            <img src="pulsarX2H.webp" alt="Pulsar X2H high-hump wireless esports gaming mouse" />
-            <div class="frame-caption">
-              <span>MODEL: PX2H-24</span>
-              <span class="mono-num">120.4 × 65 × 39 mm</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+              <p class="hero-lead">
+                High-hump symmetrical geometry engineered with a narrower waist to anchor aggressive claw and palm-claw grips at 52g to 54g in a solid, cutout-free shell.
+              </p>
 
-    <!-- Grip-Style & Hand-Size Fit Calculator -->
-    <section id="fit-calculator" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Ergonomic Sizing</p>
-            <h2 class="section-title">Grip-Style &amp; Hand-Size Fit Calculator</h2>
-          </div>
-          <span class="mono-tag">Size 1 Mini vs Size 2 Medium</span>
-        </div>
-
-        <div class="fit-grid">
-          <div class="card fit-controls">
-            <div class="field-group">
-              <span class="field-label">Primary Grip Style</span>
-              <div class="grip-pills" id="grip-pills" role="radiogroup" aria-label="Grip Style">
-                <button type="button" class="grip-btn active" data-grip="Claw">Claw Grip</button>
-                <button type="button" class="grip-btn" data-grip="Fingertip">Fingertip</button>
-                <button type="button" class="grip-btn" data-grip="Palm">Palm Grip</button>
+              <div class="hero-actions">
+                <a href="#reserve" id="btn-hero-configure" class="btn-solar">Configure Edition</a>
+                <a href="#fit-calculator" class="btn-hairline">Measure Grip Fit</a>
               </div>
             </div>
 
-            <div class="field-group">
-              <label for="hand-length" class="field-label">Hand Length (Wrist crease to middle fingertip): <strong id="hand-length-val" class="mono-num">18.5 cm</strong></label>
-              <input id="hand-length" type="range" min="15.0" max="22.0" step="0.5" value="18.5" class="range" />
+            <div class="hero-ledger" aria-label="Core hardware specifications">
+              <div class="hero-metric">
+                <strong class="hero-metric-val tabular">52g / 54g</strong>
+                <span class="hero-metric-key">Size 1 / Size 2</span>
+              </div>
+              <div class="hero-metric">
+                <strong class="hero-metric-val tabular">PAW3395</strong>
+                <span class="hero-metric-key">26,000 Max DPI</span>
+              </div>
+              <div class="hero-metric">
+                <strong class="hero-metric-val tabular">4000 Hz</strong>
+                <span class="hero-metric-key">0.25 ms Ready</span>
+              </div>
+              <div class="hero-metric">
+                <strong class="hero-metric-val tabular">90M</strong>
+                <span class="hero-metric-key">Optical Switch</span>
+              </div>
             </div>
+          </div>
+        </div>
 
-            <div class="field-group">
-              <label for="hand-width" class="field-label">Hand Width (Across knuckles incl. thumb): <strong id="hand-width-val" class="mono-num">9.5 cm</strong></label>
-              <input id="hand-width" type="range" min="7.5" max="12.0" step="0.5" value="9.5" class="range" />
+        <div class="hero-stage" data-surface="noir">
+          <div class="stage-top-meta">
+            <span class="stage-live-dot">HIGH REAR HUMP</span>
+            <span class="tabular">39.0 MM ARCH</span>
+          </div>
+
+          <div class="stage-photo-frame">
+            <svg class="stage-ring-svg" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+              <circle cx="200" cy="200" r="152" stroke="#262626" stroke-width="1" />
+              <circle cx="200" cy="200" r="172" stroke="#F8B828" stroke-width="1" stroke-dasharray="4 8" opacity="0.55" />
+              <line x1="200" y1="24" x2="200" y2="56" stroke="#9A9C96" stroke-width="1" />
+              <line x1="200" y1="344" x2="200" y2="376" stroke="#9A9C96" stroke-width="1" />
+              <line x1="28" y1="200" x2="60" y2="200" stroke="#9A9C96" stroke-width="1" />
+              <line x1="340" y1="200" x2="372" y2="200" stroke="#9A9C96" stroke-width="1" />
+            </svg>
+
+            <img
+              src="pulsarX2H.webp"
+              alt="Top-down studio photograph of the Chalk White Pulsar X2H symmetrical wireless esports gaming mouse"
+              width="480"
+              height="480"
+              fetchpriority="high"
+              class="hero-product-img"
+            />
+
+            <div class="stage-edge-price tabular" aria-label="Starting price 99 US dollars">
+              <span class="sn-vertical-rl">FROM $99</span>
             </div>
           </div>
 
-          <div class="card fit-output" id="fit-output" aria-live="polite"></div>
+          <div class="stage-bottom-meta">
+            <span>SYMMETRICAL SOLID SHELL</span>
+            <strong class="tabular">120.4 &times; 65 &times; 39 MM</strong>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Benchmark Comparator -->
-    <section id="comparator" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Telemetry Comparison</p>
-            <h2 class="section-title">Benchmark Mouse Spec Comparator</h2>
+    <!-- SECTION 2: Full-Bleed Sunburst Yellow Focal Sensor Manifesto (Plate B Homage) -->
+    <section id="sensor" class="solar-section" data-surface="solar">
+      <div class="solar-ring-decor" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="phi-grid-rev solar-grid">
+          <div class="solar-manifesto">
+            <h2 class="section-heading">PAW3395 Optical Architecture</h2>
+            <p class="solar-copy">
+              Built around PixArt's flagship PAW3395 optical engine, Pulsar Blue tactile scroll encoder, and crisp optical micro-switches rated to 90 million clicks without mechanical double-click delay.
+            </p>
+            <div class="inverted-badge-row" aria-label="Key sensor capabilities">
+              <span class="inverted-badge tabular">650 IPS Tracking</span>
+              <span class="inverted-badge tabular">50G Max Accel</span>
+              <span class="inverted-badge tabular">90M Optical Switch</span>
+              <span class="inverted-badge">Zero Cutouts</span>
+            </div>
           </div>
-          <div class="bench-toggles" id="bench-toggles" aria-label="Select benchmark mice"></div>
+
+          <div class="sensor-lab">
+            <div class="sensor-hero-readout" aria-live="polite">
+              <div class="sensor-monolith">
+                <p id="sensor-dpi-readout" class="sensor-big-num tabular">1600</p>
+                <span id="sensor-interval-tag" class="sensor-vertical-tag sn-vertical-rl tabular">0.25 MS</span>
+              </div>
+
+              <div class="sensor-sub-metrics">
+                <div class="sensor-sub-item">
+                  <span class="sensor-sub-label">Polling Rate</span>
+                  <strong id="sensor-hz-readout" class="sensor-sub-val tabular">4000 Hz</strong>
+                </div>
+                <div class="sensor-sub-item">
+                  <span class="sensor-sub-label">Counts per cm</span>
+                  <strong id="sensor-cpcm-readout" class="sensor-sub-val tabular">630 / cm</strong>
+                </div>
+                <div class="sensor-sub-item">
+                  <span class="sensor-sub-label">Receiver Tier</span>
+                  <strong id="sensor-tier-readout" class="sensor-sub-val">4K Dongle</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="sensor-controls-row">
+              <div class="disc-group">
+                <span class="disc-group-label" id="dpi-group-label">DPI Stage Preset</span>
+                <div id="dpi-discs" class="disc-list" role="radiogroup" aria-labelledby="dpi-group-label">
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="false" data-dpi="400">400</button>
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="false" data-dpi="800">800</button>
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="true" data-dpi="1600">1600</button>
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="false" data-dpi="3200">3200</button>
+                </div>
+              </div>
+
+              <div class="disc-group">
+                <span class="disc-group-label" id="polling-group-label">Wireless Polling</span>
+                <div id="polling-discs" class="disc-list" role="radiogroup" aria-labelledby="polling-group-label">
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="false" data-polling="1000">1K</button>
+                  <button type="button" class="solar-disc tabular" role="radio" aria-checked="true" data-polling="4000">4K</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="latency-tape-block">
+              <div class="latency-tape-head">
+                <span>Report Interval Proportion (1.00 ms Baseline)</span>
+                <span id="latency-ratio-label" class="tabular">0.25 ms active (4x faster packet cadence)</span>
+              </div>
+              <div class="prop-tape" role="img" aria-label="Proportional wireless polling interval comparison bar">
+                <div id="latency-tape-fill" class="prop-tape-fill tabular" style="width: 25%;">0.25 MS</div>
+                <div id="latency-tape-rest" class="prop-tape-rest tabular">0.75 MS HEADROOM</div>
+              </div>
+            </div>
+
+            <div class="sensor-sync-bar">
+              <p id="sensor-sync-note" class="sensor-sync-note">
+                4K polling pairs with the 4K Dongle Bundle ($119) for 0.25 ms wireless reporting.
+              </p>
+              <button type="button" id="btn-sync-polling" class="btn-solar-invert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                  <line x1="12" y1="4" x2="12" y2="20" />
+                  <line x1="4" y1="12" x2="20" y2="12" />
+                </svg>
+                <span>Apply Polling to Build</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Ergonomic Grip & Hand Fit Calculator (Stone Mist #DFE1DD) -->
+    <section id="fit-calculator" class="stone-section" data-surface="stone">
+      <div class="wrap">
+        <div class="section-header-row">
+          <h2 class="section-heading">Grip &amp; Hand Fit Calculator</h2>
+          <span class="section-ref-tag tabular">Size 1 Mini 115.6 mm / Size 2 Medium 120.4 mm</span>
         </div>
 
-        <div class="table-wrap card">
+        <div class="phi-grid fit-phi">
+          <div class="fit-controls-col">
+            <div class="control-block">
+              <span class="control-label" id="grip-style-label">Primary Grip Style</span>
+              <div id="grip-pills" class="grip-selector" role="radiogroup" aria-labelledby="grip-style-label">
+                <button type="button" class="grip-btn" role="radio" aria-checked="true" data-grip="Claw">Claw Grip</button>
+                <button type="button" class="grip-btn" role="radio" aria-checked="false" data-grip="Fingertip">Fingertip</button>
+                <button type="button" class="grip-btn" role="radio" aria-checked="false" data-grip="Palm">Palm Grip</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-label-row">
+                <label for="hand-length" class="control-label">Hand Length</label>
+                <strong id="hand-length-val" class="control-value-readout tabular">18.5 cm</strong>
+              </div>
+              <span class="control-help">Measured from wrist crease to tip of the middle finger.</span>
+              <input id="hand-length" type="range" min="15.0" max="22.0" step="0.5" value="18.5" class="sn-range" />
+              <div class="range-scale tabular" aria-hidden="true">
+                <span>15.0 cm</span>
+                <span>18.5 cm</span>
+                <span>22.0 cm</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-label-row">
+                <label for="hand-width" class="control-label">Hand Width</label>
+                <strong id="hand-width-val" class="control-value-readout tabular">9.5 cm</strong>
+              </div>
+              <span class="control-help">Measured across the knuckles including the thumb base.</span>
+              <input id="hand-width" type="range" min="7.5" max="12.0" step="0.5" value="9.5" class="sn-range" />
+              <div class="range-scale tabular" aria-hidden="true">
+                <span>7.5 cm</span>
+                <span>9.5 cm</span>
+                <span>12.0 cm</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="fit-output" class="fit-result-plate" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4A: Daylight Flagship Benchmark Comparator (Pure White #FFFFFF) -->
+    <section id="comparator" class="light-section" data-surface="light">
+      <div class="wrap">
+        <div class="section-header-row">
+          <h2 class="section-heading">Flagship Spec Comparator</h2>
+          <div id="bench-toggles" class="bench-toggles" role="group" aria-label="Toggle benchmark comparison mice"></div>
+        </div>
+
+        <div id="mass-comparison-band" class="mass-comparison-band" aria-label="Weight comparison across active benchmark models"></div>
+
+        <div class="table-scroll">
           <table class="spec-table">
             <thead>
-              <tr>
-                <th>Specification</th>
-                <th>Pulsar X2H</th>
-                <th id="comp-head-1">G Pro X Superlight 2</th>
-                <th id="comp-head-2">Razer Viper V3 Pro</th>
-                <th id="comp-head-3">Zowie U2</th>
+              <tr id="comparator-head-row">
+                <th scope="col">Specification</th>
+                <th scope="col" class="col-pulsar"><span class="col-pulsar-label">Pulsar X2H</span></th>
               </tr>
             </thead>
             <tbody id="comparator-body"></tbody>
@@ -141,107 +319,260 @@
       </div>
     </section>
 
-    <!-- Technical Specifications -->
-    <section id="specs" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Hardware Sheet</p>
-            <h2 class="section-title">Full Technical Specifications</h2>
-          </div>
-          <span class="mono-tag">Solid Shell · Zero Cutouts</span>
-        </div>
+    <!-- SECTION 4B: Technical Specification Ledger (Pure White #FFFFFF, Reversed Phi) -->
+    <section id="specs" class="specs-section" data-surface="light">
+      <div class="wrap">
+        <div class="phi-grid-rev specs-phi">
+          <div class="specs-aside">
+            <h2 class="section-heading">Technical Sheet</h2>
+            <p>
+              Every structural wall is molded solid with zero honeycomb perforations. Mass stays between 52g and 54g while preserving rigid side walls under high-pressure claw squeezes.
+            </p>
 
-        <div class="specs-grid">
-          <div class="spec-row"><span>Sensor Architecture</span><strong class="mono-num">PixArt PAW3395 Optical</strong></div>
-          <div class="spec-row"><span>Resolution Range</span><strong class="mono-num">50 – 26,000 DPI</strong></div>
-          <div class="spec-row"><span>Tracking Speed / Accel</span><strong class="mono-num">650 IPS · 50G</strong></div>
-          <div class="spec-row"><span>Primary Switches</span><strong class="mono-num">Optical Micro-Switch (90M)</strong></div>
-          <div class="spec-row"><span>Encoder</span><strong class="mono-num">Pulsar Blue Tactile</strong></div>
-          <div class="spec-row"><span>Polling Rate</span><strong class="mono-num">1000 Hz (4000 Hz w/ 4K Dongle)</strong></div>
-          <div class="spec-row"><span>Mass (Size 2 / Size 1)</span><strong class="mono-num">54 g / 52 g (±1 g)</strong></div>
-          <div class="spec-row"><span>Connectivity</span><strong class="mono-num">2.4GHz Wireless / USB-C Paracord</strong></div>
+            <figure class="profile-schematic">
+              <svg viewBox="0 0 360 150" width="360" height="150" fill="none" role="img" aria-label="Side-profile dimension schematic showing 39.0 millimeter rear hump and 120.4 millimeter shell length">
+                <line x1="24" y1="118" x2="336" y2="118" stroke="#0A0A0A" stroke-width="1" />
+                <path d="M36 118 C44 92, 68 42, 134 36 C198 30, 266 64, 318 106 L324 118 Z" stroke="#0A0A0A" stroke-width="1.25" fill="#FFFFFF" />
+                <circle cx="134" cy="36" r="4" fill="#F8D028" stroke="#0A0A0A" stroke-width="1" />
+                <line x1="134" y1="36" x2="134" y2="118" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="36" y1="128" x2="324" y2="128" stroke="#636560" stroke-width="1" />
+                <line x1="36" y1="122" x2="36" y2="134" stroke="#636560" stroke-width="1" />
+                <line x1="324" y1="122" x2="324" y2="134" stroke="#636560" stroke-width="1" />
+                <text x="144" y="28" fill="#0A0A0A" font-family="Jost, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">REAR HUMP 39.0 MM</text>
+                <text x="180" y="144" text-anchor="middle" fill="#636560" font-family="Jost, sans-serif" font-size="11" font-weight="500" letter-spacing="1.2">LENGTH 120.4 MM (SIZE 2)</text>
+              </svg>
+              <figcaption class="tabular">
+                <span>SOLID SHELL PROFILE</span>
+                <span>SIZE 1: 38.0 MM / SIZE 2: 39.0 MM</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <ol class="spec-ledger">
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">01</span>
+              <span class="spec-key">Sensor Architecture</span>
+              <strong class="spec-val tabular">PixArt PAW3395 Optical</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">02</span>
+              <span class="spec-key">Resolution Range</span>
+              <strong class="spec-val tabular">50 to 26,000 DPI</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">03</span>
+              <span class="spec-key">Tracking Speed / Accel</span>
+              <strong class="spec-val tabular">650 IPS / 50G</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">04</span>
+              <span class="spec-key">Primary Switches</span>
+              <strong class="spec-val tabular">Optical Micro-Switch (90M)</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">05</span>
+              <span class="spec-key">Scroll Encoder</span>
+              <strong class="spec-val">Pulsar Blue Tactile</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">06</span>
+              <span class="spec-key">Polling Rate</span>
+              <strong class="spec-val tabular">1000 Hz (4000 Hz w/ 4K Dongle)</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">07</span>
+              <span class="spec-key">Mass (Size 2 / Size 1)</span>
+              <strong class="spec-val tabular">54 g / 52 g (&plusmn;1 g)</strong>
+            </li>
+            <li class="spec-ledger-row">
+              <span class="spec-idx tabular">08</span>
+              <span class="spec-key">Connectivity</span>
+              <strong class="spec-val">2.4GHz Wireless / USB-C Paracord</strong>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Tri-Band Build Configurator & Pre-Order Summary (Plate C Homage) -->
+    <section id="reserve" class="reserve-section" data-surface="light">
+      <div class="wrap">
+        <div class="phi-grid reserve-phi">
+          <!-- Band 1: Pure White Configurator Options + Local Saved Ledger -->
+          <div class="reserve-options-col">
+            <h2 class="section-heading">Configure &amp; Reserve Build</h2>
+            <p class="reserve-intro">
+              Select your wireless tier, shell size, surface finish, and skate material. Builds are stored locally in your browser so you can compare configurations before ordering.
+            </p>
+
+            <div id="form-error-summary" class="form-error-summary" role="alert" tabindex="-1" hidden>
+              <strong>Check reservation details</strong>
+              <span id="form-error-text">Enter a reservation name or handle before saving your build.</span>
+            </div>
+
+            <form id="preorder-form" class="form-grid" novalidate>
+              <div class="field-group">
+                <label for="cfg-edition" class="field-label">Edition</label>
+                <select id="cfg-edition" class="sn-select">
+                  <option value="Standard Wireless ($99)">Standard Wireless ($99)</option>
+                  <option value="4K Dongle Bundle ($119)" selected>4K Dongle Bundle ($119)</option>
+                  <option value="eS Tournament OLED ($129)">eS Tournament OLED ($129)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="cfg-size" class="field-label">Shell Size</label>
+                <select id="cfg-size" class="sn-select">
+                  <option value="Size 2 Medium (54g)">Size 2 Medium (120.4 &times; 65 &times; 39 mm, 54g)</option>
+                  <option value="Size 1 Mini (52g)">Size 1 Mini (115.6 &times; 62 &times; 38 mm, 52g)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="cfg-color" class="field-label">Finish</label>
+                <select id="cfg-color" class="sn-select">
+                  <option value="Carbon Black">Carbon Black Matte</option>
+                  <option value="Chalk White">Chalk White Matte</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="cfg-skates" class="field-label">Skate Pack</label>
+                <select id="cfg-skates" class="sn-select">
+                  <option value="PTFE Rounded Stock">PTFE Rounded Stock (+$0)</option>
+                  <option value="Superglide Glass Skates">Superglide Glass Skates (+$18)</option>
+                </select>
+              </div>
+
+              <div class="field-group is-full">
+                <label for="cfg-buyer" class="field-label">Reservation Name or Handle</label>
+                <input
+                  id="cfg-buyer"
+                  type="text"
+                  class="sn-input"
+                  placeholder="Example: Sultan Herawan"
+                  autocomplete="name"
+                  aria-describedby="cfg-buyer-error"
+                  required
+                />
+                <p id="cfg-buyer-error" class="field-error" hidden>Enter at least 2 characters for your reservation handle.</p>
+              </div>
+            </form>
+
+            <div class="saved-ledger-block">
+              <div class="saved-ledger-head">
+                <h3 class="saved-ledger-title">Saved Reservations (<span id="saved-count" class="tabular">0</span>)</h3>
+                <button type="button" id="btn-clear-orders" class="btn-text-danger">Clear Saved</button>
+              </div>
+              <div id="storage-error-banner" class="form-error-summary" role="alert" hidden>
+                <strong>Local storage unavailable</strong>
+                <span>Browser storage is blocked. Reservations remain visible for this session only.</span>
+              </div>
+              <ul id="saved-orders-list" class="orders-ledger" aria-live="polite"></ul>
+            </div>
+          </div>
+
+          <!-- Band 2 & Band 3: Ink Black [24,24,0,0] Configuration Summary -> Full-Width #F8D028 CTA -->
+          <div class="triband-column" data-surface="noir">
+            <div class="triband-noir-slab">
+              <div class="triband-thumb-row">
+                <div class="triband-thumb-wrap">
+                  <img
+                    src="pulsarX2H.webp"
+                    alt="Pulsar X2H build preview thumbnail"
+                    width="480"
+                    height="480"
+                    class="triband-thumb-img"
+                  />
+                  <span id="summary-edge-price" class="triband-thumb-price sn-vertical-rl tabular">$119</span>
+                </div>
+                <div>
+                  <h3 id="summary-edition-title" class="triband-build-heading">4K Dongle Bundle</h3>
+                  <p id="summary-shell-sub" class="triband-build-sub">Size 2 Medium (54g) / Carbon Black</p>
+                </div>
+              </div>
+
+              <div class="triband-rows">
+                <div class="triband-row">
+                  <span>Base Edition</span>
+                  <strong id="summary-base-price" class="tabular">$119</strong>
+                </div>
+                <div class="triband-row">
+                  <span>Skate Pack</span>
+                  <strong id="summary-skate-price" class="tabular">PTFE Stock ($0)</strong>
+                </div>
+                <div class="triband-row">
+                  <span>Estimated Mass</span>
+                  <strong id="summary-mass" class="tabular">54 g</strong>
+                </div>
+                <div class="triband-row">
+                  <span>Wireless Polling</span>
+                  <strong id="summary-polling" class="tabular">4000 Hz</strong>
+                </div>
+              </div>
+
+              <div class="triband-total-row">
+                <span class="triband-total-label">Estimated Total</span>
+                <strong id="cfg-total" class="triband-total-val tabular">$119</strong>
+              </div>
+            </div>
+
+            <button type="submit" form="preorder-form" id="btn-save-order" class="triband-cta">
+              <span>Reserve Build</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+                <line x1="6" y1="18" x2="18" y2="6" />
+                <polyline points="8 6 18 6 18 16" />
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>Pulsar X2H Hardware Showcase</span>
-      <span class="mono-num">Monochrome Precision Edition</span>
+  <footer class="site-footer" data-surface="light">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">PULSAR X2H Hardware Specification Showcase</span>
+      <p class="footer-credit">Muhammad Sultan Hafidz Herawan &middot; S1 Sistem Informasi &middot; Fakultas Teknologi Cerdas (FTC) &middot; UDINUS</p>
     </div>
   </footer>
 
-  <!-- Pre-Order / Configurator Drawer -->
+  <!-- Saved Reservations Slide-Over Drawer (Tri-Band Anatomy) -->
   <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
   <aside id="config-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
     <div class="drawer-head">
-      <div>
-        <p class="eyebrow">Direct Build Reservation</p>
-        <h2 id="drawer-title" class="drawer-title">Configure Pulsar X2H</h2>
-      </div>
-      <button type="button" id="btn-close-drawer" class="btn btn-outline btn-sm" aria-label="Close configurator">Close</button>
+      <h2 id="drawer-title" class="drawer-title">Saved Builds</h2>
+      <button type="button" id="btn-close-drawer" class="drawer-close-btn" aria-label="Close saved builds drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" />
+          <line x1="19" y1="5" x2="5" y2="19" />
+        </svg>
+      </button>
     </div>
 
-    <form id="preorder-form" class="drawer-body">
-      <div class="field-group">
-        <label for="cfg-edition" class="field-label">Edition</label>
-        <select id="cfg-edition" class="select">
-          <option value="Standard Wireless ($99)">Standard Wireless — $99</option>
-          <option value="4K Dongle Bundle ($119)">4K Dongle Bundle — $119</option>
-          <option value="eS Tournament OLED ($129)">eS Tournament OLED — $129</option>
-        </select>
-      </div>
+    <div class="drawer-body">
+      <ul id="drawer-orders-list" class="orders-ledger" aria-live="polite"></ul>
+    </div>
 
-      <div class="field-group">
-        <label for="cfg-size" class="field-label">Shell Size</label>
-        <select id="cfg-size" class="select">
-          <option value="Size 2 Medium (54g)">Size 2 Medium (120.4 × 65 × 39 mm · 54g)</option>
-          <option value="Size 1 Mini (52g)">Size 1 Mini (115.6 × 62 × 38 mm · 52g)</option>
-        </select>
+    <div class="drawer-footer-actions" data-surface="noir">
+      <div class="drawer-footer-noir">
+        <div class="drawer-footer-row">
+          <span>Saved Builds</span>
+          <span id="drawer-count-label" class="tabular">0</span>
+        </div>
+        <div class="drawer-footer-row">
+          <span>Combined Total</span>
+          <strong id="drawer-combined-total" class="tabular">$0</strong>
+        </div>
       </div>
-
-      <div class="field-group">
-        <label for="cfg-color" class="field-label">Finish</label>
-        <select id="cfg-color" class="select">
-          <option value="Carbon Black">Carbon Black Matte</option>
-          <option value="Chalk White">Chalk White Matte</option>
-        </select>
-      </div>
-
-      <div class="field-group">
-        <label for="cfg-skates" class="field-label">Skate Pack</label>
-        <select id="cfg-skates" class="select">
-          <option value="PTFE Rounded Stock">PTFE Rounded Stock (+$0)</option>
-          <option value="Superglide Glass Skates">Superglide Glass Skates (+$18)</option>
-        </select>
-      </div>
-
-      <div class="field-group">
-        <label for="cfg-buyer" class="field-label">Reservation Name / Handle</label>
-        <input id="cfg-buyer" type="text" class="input" placeholder="e.g. Alex Pratama" required />
-      </div>
-
-      <div class="drawer-summary">
-        <span>Estimated Total</span>
-        <strong id="cfg-total" class="mono-num">$99</strong>
-      </div>
-
-      <div class="drawer-actions">
-        <button type="submit" id="btn-save-order" class="btn btn-solid">Save Pre-Order</button>
-        <button type="button" id="btn-clear-orders" class="btn btn-outline">Clear Saved</button>
-      </div>
-
-      <div class="saved-orders">
-        <p class="field-label">Saved Reservations (<span id="saved-count" class="mono-num">0</span>)</p>
-        <ul id="saved-orders-list" class="orders-list"></ul>
-      </div>
-    </form>
+      <button type="button" id="btn-drawer-configure" class="triband-cta">
+        <span>Configure Another Build</span>
+      </button>
+    </div>
   </aside>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
