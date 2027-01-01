@@ -5,7 +5,7 @@
 ﻿# Pulsar X2H: Hardware Launch Showcase
 
 ## Overview
-Editorial hardware product launch page for the **Pulsar X2H** high-hump symmetrical wireless esports gaming mouse. Built with a Golden Symmetry (`61.8% : 38.2%`) layout, `Bodoni Moda` and `Jost` typography, `tabular-nums` hardware telemetry, and full interactive buyer decision tools.
+Editorial hardware product launch page for the **Pulsar X2H** high-hump symmetrical wireless esports gaming mouse. Built with a Golden Symmetry (`61.8% : 38.2%`) layout, `Newsreader` and `Plus Jakarta Sans` typography, `tabular-nums` hardware telemetry, and full interactive buyer decision tools.
 
 ## Features
 - **Phi Editorial Hero & Noir Studio Stage**: Balanced `61.8%` Pure White editorial masthead paired with a `38.2%` Ink Black studio frame showcasing `pulsarX2H.webp`, `52g / 54g` weight spec strip, and core hardware specifications (`PAW3395`, `26,000 DPI`, `4000 Hz`, `90M` optical switches).
